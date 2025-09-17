@@ -1,0 +1,310 @@
+<!--Looks like you're ready to get making with Pitt Fuego Webtext Generator. Good luck. Let's remember a few basics:
+
+1. If you haven't worked through an introductory project like "I Am...A Project in Becoming," please do so. It will give you the basic skills to use this webtext generator.
+2. Use HTML5 compatible file formats.
+3. Reduce image size when possible. 
+4. Keep asset names simple and machine readable. We recommend camelCase. 
+5. Match asset name and file type in your code. Be case sensitive. 
+6. Consider accessibility: Use alt-text to describe images for the visually impaired, be descriptive when labeling links, and use clear button language. 
+7. Be respectful of your own and others' privacy. 
+8. Consult W3 or Stack Overflow when our code is not working or you need it to do something more than it's doing.
+9. When you make a mistake, Control Z, Control Z, Control Z...
+10. Publish, share, spread the love!-->
+
+<!--BTW. You can leave these hidden HTML text fields be, or delete them. They are but road signs, absent from the larger design-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weapons</title>
+    <style>
+        /* Import Clue-style font */
+        @import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap');
+
+        /* Body styling */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'IM Fell English SC', serif;
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+
+        /* Header styling */
+        header {
+            padding: 40px 20px 20px 20px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            color: white;
+            text-shadow: 2px 2px 0px red; /* red outline effect */
+            margin: 0;
+        }
+
+        header h2 {
+            font-size: 1.5em;
+            color: white;
+            text-shadow: 1px 1px 0px red;
+            margin: 10px 0 40px 0;
+            font-weight: normal;
+        }
+
+        /* Weapon grid */
+        .weapon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            justify-items: center;
+            padding: 0 50px;
+        }
+
+        .weapon-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .weapon-item img {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+            border: 2px solid white;
+            box-shadow: 2px 2px 10px rgba(255, 0, 0, 0.5);
+            margin-bottom: 10px;
+            transition: transform 0.2s;
+        }
+
+        .weapon-item img:hover {
+            transform: scale(1.1);
+        }
+
+        .weapon-item p {
+            margin: 0;
+            font-size: 1.1em;
+            text-shadow: 1px 1px 0px red;
+        }
+
+        /* Button at bottom */
+        footer {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .next-button {
+            display: inline-block;
+            padding: 1em 2em;
+            font-size: 1.2em;
+            text-decoration: none;
+            background-color: #a52a2a; /* deep red */
+            color: #fff;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(165, 42, 42, 0.7);
+            transition: 0.3s;
+        }
+
+        .next-button:hover {
+            background-color: #7a1e1e;
+            box-shadow: 0px 0px 20px rgba(255, 0, 0, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Meet the Guests</h1>
+        <h2>Everyone's a suspect...</h2>
+    </header>
+
+    <div class="weapon-grid">
+        <div class="weapon-item">
+            <img src="Mrs.White.jpg" alt="  Mrs.White">
+            <p>Miss White</p>
+        </div>
+        <div class="weapon-item">
+            <img src="Mrs.Scarlet.jpg" alt="Mrs.Scarlet">
+            <p>Mrs. Scarlet</p>
+        </div>
+        <div class="weapon-item">
+            <img src="Mr.Green.jpg" alt="Mr.Green">
+            <p>Mr. Green </p>
+        </div>
+        <div class="weapon-item">
+            <img src="Colonel Mustard.jpg" alt="Colonel Mustard">
+            <p>Colonel Mustard</p>
+        </div>
+        <div class="weapon-item">
+            <img src="Mrs.Peacock.jpg" alt="Lead Pipe">
+            <p>Mrs. Peacock</p>
+        </div>
+        <div class="weapon-item">
+            <img src="Professor Plum.jpg" alt="Prof Plum">
+            <p>Professor Plum</p>
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+  <footer>
+        <a href="Weapons.html" class="next-button">Arm yourself </a>
+    </footer>
+</body>
+</html>
+
+
+
+     <!--Looking to add components? You've come to the right place. Copy and paste Code Snippets and add to the body section. Adjust class properties on style.css.
+
+
+        
+     Looking to publish this webtext in GitHub? Here are your next steps:
+
+     Sign in to GitHub. Create a new repository. Name it. Click “uploading an existing file,” then select/drag and drop all of your files... all of them, index.html. style.css, readme, and your image assets. Click "commit." Now go to your repository "settings." Scroll down to "Pages." Here you will change "source" from "none" to "main" branch. This will publish your webtext online. Copy your URL from this settings page...and now it's time to circulate your webtext! Peace and love only, Stephen Quigley, University of Pittsburgh, 2021.-->
+
+
+
+       <!--Looking to add components? You've come to the right place. Copy and paste Code Snippets and add to the body section. Adjust class CSS properties on style.css.
+
+
+    ***Add Text Block***
+
+    (Format textblock using inline styling: text-align: left, center, justify, right. To improve accessibility, always left-align text longer than three lines; Format text: <i>italics</i>; <b>bold</b>; <u>underline</u>; <mark>highlight</mark>; <sup>superscript</sup>; <sub>subscript</sub>; Link Website: <a href="link">LinkName</a>; Line Breaks: <br></br>;
+
+  <div class="text-block" style="text-align: left">
+    <h2>Header</h2>
+       <p>We recommend using our mobile-ready text sizing. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+  </div>
+
+
+
+    ***Add Pull Quote***
+
+    (Format text: Italics: <i>italics</i>; Bold: <b>bold</b>. Change font and font size using CSS)
+
+  <div class="pull-quote" style="text-align: center">
+    <h2>Excepteur sint occaecat cupidatat non proident!</h2>
+  </div>
+
+
+
+    ***Bulleted Points or List***
+
+    (Nest within text-block or style using CSS. Change <ul> to <ol> in HTML to switch from unordered list to ordered list.)
+
+  <div>
+    <ul>
+      <li>first</li>
+      <li>second</li>
+      <li>third</li>
+    </ul>
+  </div>
+
+
+
+    ***Add Link that Looks Like a Button***
+
+    (Clearly label link action. For more stylings, find button-box class properties on style.css)
+
+  <div class="button-box">
+    <a href="https://pitt-fuego.github.io/Pitt-Fuego-Coding-Tools/" class="button">Go to Fuego</a>
+  </div>
+
+
+
+    ***Add CSS Flexbox Container with Placeholder Images***
+
+    (Add or subtract columns. Control column width using CSS.)
+
+  <div class="flexbox-container">
+    <div class="row">
+        <div class="column">
+            <img src="pgrid1.jpg" alt="describe the image HERE for accessibility purposes">
+            <img src="pgrid2.jpg" alt="describe the image HERE for accessibility purposes">
+        </div>
+        <div class="column">
+            <img src="pgrid3.jpg" alt="describe the image HERE for accessibility purposes">
+            <img src="pgrid4.jpg" alt="describe the image HERE for accessibility purposes">
+        </div>
+        <div class="column">
+            <img src="pgrid5.jpg" alt="describe the image HERE for accessibility purposes">
+            <img src="pgrid6.jpg" alt="describe the image HERE for accessibility purposes">
+        </div>
+    </div>
+        <p><i>Add a caption.</i></p>
+  </div>
+
+
+
+    ***Add Image Frame and Filters***
+
+    (Control image width using inline styling. Adjust "frame" class properties using CSS.)
+
+  <img class="frame" src="codela.jpg" width="50%" alt="describe the image HERE for accessibility purposes">
+    <div class="caption">
+      <p><i>Add a caption</i></p>
+    </div>
+  
+
+
+
+    ***Add Polaroid***
+
+    (Control image width using CSS.)
+
+  <div class="polaroid">
+    <img src="polaroid.jpg" alt="describe the image HERE for accessibility purposes">
+      <div class="polaroid-caption">
+        <p><i>Add a caption</i></p>
+      </div>
+  </div>
+
+
+
+      ***Add Image Container with Text Box***
+
+      (Control Image Container properties using CSS.)
+
+  <div class="image-container">
+    <img src="fuego.jpg" alt="describe image here">
+      <div class="image-container-text">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+  </div>
+
+
+
+    ***Add Parallax Window***
+
+      (Adjust window height using parallax class on style.css)
+
+  <div class="parallax"></div>
+    <div class="caption">
+      <p><i>Add a caption.</i></p>
+  </div>
+
+
+
+     ***Embed YouTube Video***
+
+  <div class="video">
+    <div class="video-container">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/KVUBbM7pIYw?si=S02HKRwmh-psrWHJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+         <p>Add a caption.</p>
+  </div>
+
+
+    ***Add Copyright Footer***
+
+  <div class="footer">
+    <p><i>Copyright Your Name, Year.</i></p>
+  </div>
+
+
+
+    ***Need something that's not here? Go to https://www.w3schools.com to find all kinds of resources to facilitate your code learning.***

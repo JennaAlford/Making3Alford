@@ -1,0 +1,90 @@
+/* Select readable font and text/background colors with good contrast. To search for different Google Fonts, go to https://www.w3schools.com/howto/howto_google_fonts.asp */
+/* Global styles */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000; /* Dark background */
+  color: #f4e8d9;         /* Creamy parchment text */
+  font-family: "Georgia", serif;
+  text-align: center;
+}
+
+/* Header */
+/* Title (Clue logo style) */
+.title {
+  font-size: 6em;
+  font-family: 'Anton', sans-serif;
+  font-weight: 900;
+  color: white;
+
+  /* Thick red outline */
+  -webkit-text-stroke: 4px #a52a2a;
+  text-shadow: 8px #a52a2a;
+
+  /* Optional glow for effect */
+  text-shadow: 0px 0px 15px rgba(165, 42, 42, 0.7);
+
+  margin: 0;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1.5em;
+  font-family: "Georgia", serif;
+  font-style: italic;
+  color: #f4e8d9;        /* parchment cream */
+  margin-top: 0.5em;
+  letter-spacing: 1px;   /* spacing for elegance */
+}
+
+
+/* Castle image */
+.castle-container {
+  display: flex;
+  justify-content: center;
+  margin: 2em 0;
+}
+
+.castle {
+  max-width: 500px;
+  border: 6px solid #f4e8d9;
+  box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.3);
+}
+
+/* Button */
+footer {
+  margin: 3em 0;
+}
+
+.next-button {
+  display: inline-block;
+  padding: 1em 2em;
+  font-size: 1.2em;
+  text-decoration: none;
+  background-color: #a52a2a; /* deep red, like blood */
+  color: #fff;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgba(165, 42, 42, 0.7);
+  transition: 0.3s;
+}
+
+.next-button:hover {
+  background-color: #7a1e1e;
+  box-shadow: 0px 0px 20px rgba(255, 0, 0, 0.6);
+}
+
+
+/* pushpin effect for each guest card */
+.corkboard .guest::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 14px;
+  background: radial-gradient(circle at 30% 30%, #fff, #ddd 40%, #bbb 100%);
+  border-radius: 50%;
+  box-shadow: 0 2px 2px rgba(0,0,0,0.6);
+  z-index: 4;
+}
